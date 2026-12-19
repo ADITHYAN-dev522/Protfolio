@@ -43,6 +43,7 @@
                 <a href="#experience" class="nav-link">Experience</a>
                 <a href="#skills" class="nav-link">Skills</a>
                 <a href="#projects" class="nav-link">Projects</a>
+                <a href="#advisories" class="nav-link">Advisories</a>
                 <a href="#certificates" class="nav-link">Certificates</a>
                 <a href="#contact" class="nav-link">Contact</a>
             </div>
@@ -62,6 +63,7 @@
             <a href="#experience" class="mobile-link">Experience</a>
             <a href="#skills" class="mobile-link">Skills</a>
             <a href="#projects" class="mobile-link">Projects</a>
+            <a href="#advisories" class="mobile-link">Advisories</a>
             <a href="#certificates" class="mobile-link">Certificates</a>
             <a href="#contact" class="mobile-link">Contact</a>
         </div>
@@ -347,8 +349,151 @@
             </div>
         </section>
 
+        <!-- ===== CVES & ADVISORIES SECTION ===== -->
+        <section class="section section-alt" id="advisories">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">CVEs &amp; Advisories</h2>
+                    <p class="section-subtitle">Published security advisories I reported to open-source projects.
+                    </p>
+                </div>
+                <div class="advisories-grid">
+                    <!-- Advisory 1 -->
+                    <a class="advisory-card reveal"
+                        href="https://github.com/webonyx/graphql-php/security/advisories/GHSA-x958-wpc5-3pwf"
+                        target="_blank" rel="noopener noreferrer">
+                        <div class="chip-group">
+                            <span class="chip chip-sm chip-sev-mod">Moderate</span>
+                            <span class="chip chip-sm chip-cve">CVE requested</span>
+                        </div>
+                        <h3 class="advisory-title">Memory and CPU exhaustion in suggestion lists for oversized or
+                            request-defined names</h3>
+                        <p class="advisory-meta">webonyx/graphql-php · GHSA-x958-wpc5-3pwf</p>
+                    </a>
+                    <!-- Advisory 2 -->
+                    <a class="advisory-card reveal"
+                        href="https://github.com/webonyx/graphql-php/security/advisories/GHSA-xm5x-qq66-pr94"
+                        target="_blank" rel="noopener noreferrer">
+                        <div class="chip-group">
+                            <span class="chip chip-sm chip-sev-mod">Moderate</span>
+                            <span class="chip chip-sm chip-cve">CVE requested</span>
+                        </div>
+                        <h3 class="advisory-title">Denial of Service via memory exhaustion from many variable
+                            coercion errors</h3>
+                        <p class="advisory-meta">webonyx/graphql-php · GHSA-xm5x-qq66-pr94</p>
+                    </a>
+                    <!-- Advisory 3 -->
+                    <a class="advisory-card reveal"
+                        href="https://github.com/webonyx/graphql-php/security/advisories/GHSA-h682-28vx-h9ff"
+                        target="_blank" rel="noopener noreferrer">
+                        <div class="chip-group">
+                            <span class="chip chip-sm chip-sev-mod">Moderate</span>
+                            <span class="chip chip-sm chip-cve">CVE requested</span>
+                        </div>
+                        <h3 class="advisory-title">Quadratic validation cost in SingleFieldSubscription via document
+                            rescan per subscription operation</h3>
+                        <p class="advisory-meta">webonyx/graphql-php · GHSA-h682-28vx-h9ff</p>
+                    </a>
+                    <!-- Advisory 4 -->
+                    <a class="advisory-card reveal"
+                        href="https://github.com/webonyx/graphql-php/security/advisories/GHSA-f74w-4g25-pc7p"
+                        target="_blank" rel="noopener noreferrer">
+                        <div class="chip-group">
+                            <span class="chip chip-sm chip-sev-mod">Moderate</span>
+                            <span class="chip chip-sm chip-cve">CVE requested</span>
+                        </div>
+                        <h3 class="advisory-title">Memory and CPU exhaustion when locating or printing error
+                            positions in large documents</h3>
+                        <p class="advisory-meta">webonyx/graphql-php · GHSA-f74w-4g25-pc7p</p>
+                    </a>
+                    <!-- Advisory 5 -->
+                    <a class="advisory-card reveal"
+                        href="https://github.com/webonyx/graphql-php/security/advisories/GHSA-8vf2-xc29-jgjh"
+                        target="_blank" rel="noopener noreferrer">
+                        <div class="chip-group">
+                            <span class="chip chip-sm chip-sev-mod">Moderate</span>
+                            <span class="chip chip-sm chip-cve">CVE requested</span>
+                        </div>
+                        <h3 class="advisory-title">Quadratic validation cost in NoUnusedFragments via per-operation
+                            fragment-closure recomputation</h3>
+                        <p class="advisory-meta">webonyx/graphql-php · GHSA-8vf2-xc29-jgjh</p>
+                    </a>
+                    <!-- Advisory 6 -->
+                    <a class="advisory-card reveal"
+                        href="https://github.com/pgEdge/pgedge-postgres-mcp/security/advisories/GHSA-qq32-8h9p-6w3m"
+                        target="_blank" rel="noopener noreferrer">
+                        <div class="chip-group">
+                            <span class="chip chip-sm chip-sev-mod">Moderate</span>
+                            <span class="chip chip-sm chip-cve">CVE requested</span>
+                        </div>
+                        <h3 class="advisory-title">authenticate_user reveals which usernames belong to disabled
+                            accounts</h3>
+                        <p class="advisory-meta">pgEdge/pgedge-postgres-mcp · GHSA-qq32-8h9p-6w3m</p>
+                    </a>
+                    <!-- Advisory 7 -->
+                    <a class="advisory-card reveal"
+                        href="https://github.com/pgEdge/pgedge-postgres-mcp/security/advisories/GHSA-pc3g-fh25-w8wr"
+                        target="_blank" rel="noopener noreferrer">
+                        <div class="chip-group">
+                            <span class="chip chip-sm chip-sev-mod">Moderate</span>
+                            <span class="chip chip-sm chip-cve">CVE requested</span>
+                        </div>
+                        <h3 class="advisory-title">Login rate limit reset by a successful login from the same
+                            address</h3>
+                        <p class="advisory-meta">pgEdge/pgedge-postgres-mcp · GHSA-pc3g-fh25-w8wr</p>
+                    </a>
+                    <!-- Advisory 8 -->
+                    <a class="advisory-card reveal"
+                        href="https://github.com/pgEdge/pgedge-postgres-mcp/security/advisories/GHSA-g9qg-3xh4-q98g"
+                        target="_blank" rel="noopener noreferrer">
+                        <div class="chip-group">
+                            <span class="chip chip-sm chip-sev-mod">Moderate</span>
+                            <span class="chip chip-sm chip-cve">CVE requested</span>
+                        </div>
+                        <h3 class="advisory-title">query_database row limit disabled by a trailing comment</h3>
+                        <p class="advisory-meta">pgEdge/pgedge-postgres-mcp · GHSA-g9qg-3xh4-q98g</p>
+                    </a>
+                    <!-- Advisory 9 -->
+                    <a class="advisory-card reveal"
+                        href="https://github.com/pgEdge/pgedge-postgres-mcp/security/advisories/GHSA-x7f8-wj9r-jf84"
+                        target="_blank" rel="noopener noreferrer">
+                        <div class="chip-group">
+                            <span class="chip chip-sm chip-sev-high">High</span>
+                            <span class="chip chip-sm chip-cve">CVE requested</span>
+                        </div>
+                        <h3 class="advisory-title">Read-only guard bypassed by quoted function names or COPY to a
+                            server file in query_database</h3>
+                        <p class="advisory-meta">pgEdge/pgedge-postgres-mcp · GHSA-x7f8-wj9r-jf84</p>
+                    </a>
+                    <!-- Advisory 10 -->
+                    <a class="advisory-card reveal"
+                        href="https://github.com/dolthub/dolt/security/advisories/GHSA-frhh-frp8-x4ww" target="_blank"
+                        rel="noopener noreferrer">
+                        <div class="chip-group">
+                            <span class="chip chip-sm chip-sev-high">High</span>
+                            <span class="chip chip-sm chip-cve">CVE requested</span>
+                        </div>
+                        <h3 class="advisory-title">Argument and command injection through ssh:// remote URLs</h3>
+                        <p class="advisory-meta">dolthub/dolt · GHSA-frhh-frp8-x4ww</p>
+                    </a>
+                    <!-- Advisory 11 -->
+                    <a class="advisory-card reveal"
+                        href="https://github.com/dolthub/dolt/security/advisories/GHSA-6h7f-pqcp-7vh4" target="_blank"
+                        rel="noopener noreferrer">
+                        <div class="chip-group">
+                            <span class="chip chip-sm chip-sev-high">High</span>
+                            <span class="chip chip-sm chip-cve">CVE requested</span>
+                        </div>
+                        <h3 class="advisory-title">Dolt version-control procedures did not require SQL write
+                            privileges</h3>
+                        <p class="advisory-meta">dolthub/dolt · GHSA-6h7f-pqcp-7vh4</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+
         <!-- ===== CERTIFICATES & ACHIEVEMENTS SECTION ===== -->
-        <section class="section section-alt" id="certificates">
+        <section class="section" id="certificates">
             <div class="container">
                 <div class="section-header reveal">
                     <h2 class="section-title">Certificates &amp; Achievements</h2>
@@ -405,7 +550,7 @@
         </section>
 
         <!-- ===== CONTACT SECTION ===== -->
-        <section class="section" id="contact">
+        <section class="section section-alt" id="contact">
             <div class="container">
                 <div class="contact-wrapper reveal">
                     <h2 class="section-title text-center">Let's Connect</h2>

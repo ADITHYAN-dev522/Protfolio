@@ -926,6 +926,63 @@ ul, ol { list-style: none; }
 }
 
 
+/* ───────────── ADVISORIES SECTION ───────────── */
+.advisories-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--gutter);
+}
+@media (min-width: 768px) {
+    .advisories-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+.advisory-card {
+    padding: 28px;
+    background: var(--surface-container-lowest);
+    border: 1px solid var(--surface-variant);
+    border-radius: var(--radius-xl);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.06),
+                0 8px 10px -6px rgba(0, 0, 0, 0.04);
+    transition: transform 0.4s var(--ease-spring), box-shadow 0.4s var(--ease-out), border-color 0.3s ease;
+}
+.advisory-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 16px 32px -8px rgba(0, 0, 0, 0.1);
+    border-color: rgba(6, 78, 59, 0.3);
+}
+
+.advisory-title {
+    font-family: var(--font-body);
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.4;
+    color: var(--on-background);
+}
+
+.advisory-meta {
+    font-family: var(--font-label);
+    font-size: 12px;
+    color: var(--secondary);
+    margin-top: auto;
+}
+
+.chip-sev-high {
+    background: var(--error-container);
+    color: var(--on-error-container);
+}
+.chip-sev-mod {
+    background: var(--secondary-container);
+    color: var(--on-secondary-container);
+}
+.chip-cve {
+    background: var(--primary-fixed);
+    color: var(--on-primary-fixed);
+}
+
+
 /* ───────────── CONTACT SECTION ───────────── */
 .contact-wrapper {
     max-width: 480px;
