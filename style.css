@@ -102,6 +102,12 @@ button {
 
 ul, ol { list-style: none; }
 
+/* Icon ligatures must keep their original casing */
+.material-symbols-outlined {
+    text-transform: none;
+    letter-spacing: normal;
+}
+
 .sr-only {
     position: absolute;
     width: 1px;
@@ -477,6 +483,22 @@ ul, ol { list-style: none; }
     padding-bottom: 72px;
 }
 
+/* Decorative 3D wireframe orb, drawn on canvas by script.js */
+.hero-canvas-wrap {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+}
+.hero-canvas-wrap canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+@media (max-width: 767px) {
+    .hero-canvas-wrap { display: none; }
+}
+
 .hero-grid {
     position: relative;
     z-index: 2;
@@ -768,7 +790,7 @@ ul, ol { list-style: none; }
     overflow: hidden;
     display: flex;
     flex-direction: column;
-    transition: border-color 0.2s ease, background-color 0.2s ease;
+    transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.18s ease-out;
 }
 .project-card:hover {
     border-color: var(--border-strong);
